@@ -146,3 +146,7 @@ Microsoft and their lack of EU VAT compliance
 Notice anything odd? How about the 23% rate of VAT they're charging me even though I'm based in the UK!
 
 Well done, Mr. Tax man. Well done.
+
+Details for MOSS rules for different countries: 
+- [Ireland](http://www.revenue.ie/en/tax/vat/leaflets/mini-one-stop-shop.html)
+- WIP to see other countries please create a pull request
