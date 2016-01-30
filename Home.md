@@ -27,7 +27,7 @@ Essentially it's a spreadsheet that you send HMRC each quarter containing the na
 
 Tracking customer location and VAT rate
 
-In order to comply with EU regulatory requirements you need to prove your customer location. There are a few services that will handle this for you, for example, Taxamo - otherwise there's a good chance you're going to have to build this into your checkout / subscription process.
+In order to comply with EU regulatory requirements you need to prove your customer location. There are a few services that will handle this for you, for example, [Taxamo](https://www.taxamo.com/) - otherwise there's a good chance you're going to have to build this into your checkout / subscription process.
 
 I had the joy of doing this in my Christmas holidays (yes we left it till the last minute). In order to comply we record the customer's address, their credit card country of origin and their IP address. I believe this is enough but I'd recommend checking the HMRC site for full details.
 
